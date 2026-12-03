@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03 07:36:20",
+  "generated_at": "2026-12-03 12:25:15",
   "market_summary": {
     "shanghai": {
-      "close": 3667.76,
-      "pct_change": 0.4
+      "close": 3667.94,
+      "pct_change": 0.0
     },
     "shenzhen": {
-      "close": 11062.43,
-      "pct_change": 0.55
+      "close": 11106.34,
+      "pct_change": 0.4
     }
   },
   "signals": [
