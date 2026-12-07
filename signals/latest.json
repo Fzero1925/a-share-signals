@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04 23:24:53",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07 17:58:13",
   "market_summary": {
     "shanghai": {
-      "close": 3618.69,
-      "pct_change": -1.24
+      "close": 3600.62,
+      "pct_change": -0.5
     },
     "shenzhen": {
-      "close": 10701.06,
-      "pct_change": -3.03
+      "close": 10599.24,
+      "pct_change": -0.95
     }
   },
   "signals": [
@@ -19,19 +19,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1513.0,
-          "pct_change": 1.89,
-          "rsi14": 67.6,
-          "adx14": 42.3
+          "close": 1532.88,
+          "pct_change": 1.31,
+          "rsi14": 70.6,
+          "adx14": 43.7
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1513.0,
-          "pct_change": 1.89,
-          "rsi14": 67.6,
-          "adx14": 42.3
+          "close": 1532.88,
+          "pct_change": 1.31,
+          "rsi14": 70.6,
+          "adx14": 43.7
         }
       ],
       "name": "贵州茅台"
@@ -43,19 +43,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.19,
-          "pct_change": 0.74,
-          "rsi14": 56.3,
-          "adx14": 22.7
+          "close": 12.18,
+          "pct_change": -0.08,
+          "rsi14": 55.9,
+          "adx14": 21.6
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.19,
-          "pct_change": 0.74,
-          "rsi14": 56.3,
-          "adx14": 22.7
+          "close": 12.18,
+          "pct_change": -0.08,
+          "rsi14": 55.9,
+          "adx14": 21.6
         }
       ],
       "name": "平安银行"
@@ -67,19 +67,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 205.02,
-          "pct_change": -3.13,
-          "rsi14": 30.8,
-          "adx14": 31.9
+          "close": 205.8,
+          "pct_change": 0.38,
+          "rsi14": 31.6,
+          "adx14": 32.4
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 205.02,
-          "pct_change": -3.13,
-          "rsi14": 30.8,
-          "adx14": 31.9
+          "close": 205.8,
+          "pct_change": 0.38,
+          "rsi14": 31.6,
+          "adx14": 32.4
         }
       ],
       "name": "宁德时代"
