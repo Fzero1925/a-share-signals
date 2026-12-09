@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 02:32:31",
+  "market_summary": {
+    "shanghai": {
+      "close": 3635.07,
+      "pct_change": -0.12
+    },
+    "shenzhen": {
+      "close": 10667.45,
+      "pct_change": -0.94
+    }
+  },
+  "signals": [
+    {
+      "code": "600519",
+      "strategies": [
+        {
+          "strategy": "TrendFollowStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 1523.0,
+          "pct_change": 1.4,
+          "rsi14": 64.7,
+          "adx14": 45.3
+        },
+        {
+          "strategy": "MomentumStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 1523.0,
+          "pct_change": 1.4,
+          "rsi14": 64.7,
+          "adx14": 45.3
+        }
+      ],
+      "name": "贵州茅台"
+    },
+    {
+      "code": "000001",
+      "strategies": [
+        {
+          "strategy": "TrendFollowStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 12.08,
+          "pct_change": -0.9,
+          "rsi14": 51.2,
+          "adx14": 20.2
+        },
+        {
+          "strategy": "MomentumStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 12.08,
+          "pct_change": -0.9,
+          "rsi14": 51.2,
+          "adx14": 20.2
+        }
+      ],
+      "name": "平安银行"
+    },
+    {
+      "code": "300750",
+      "strategies": [
+        {
+          "strategy": "TrendFollowStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 199.58,
+          "pct_change": -0.83,
+          "rsi14": 28.8,
+          "adx14": 33.7
+        },
+        {
+          "strategy": "MomentumStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 199.58,
+          "pct_change": -0.83,
+          "rsi14": 28.8,
+          "adx14": 33.7
+        }
+      ],
+      "name": "宁德时代"
+    },
+    {
+      "code": "601318",
+      "strategies": [
+        {
+          "strategy": "TrendFollowStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 55.0,
+          "pct_change": -1.61,
+          "rsi14": 52.1,
+          "adx14": 14.0
+        },
+        {
+          "strategy": "MomentumStrategy",
+          "action": "SELL",
+          "reason": "触发卖出信号",
+          "close": 55.0,
+          "pct_change": -1.61,
+          "rsi14": 52.1,
+          "adx14": 14.0
+        }
+      ],
+      "name": "中国平安"
+    },
+    {
+      "code": "600036",
+      "strategies": [
+        {
+          "strategy": "TrendFollowStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 42.56,
+          "pct_change": 0.69,
+          "rsi14": 49.6,
+          "adx14": 18.1
+        },
+        {
+          "strategy": "MomentumStrategy",
+          "action": "HOLD",
+          "reason": "",
+          "close": 42.56,
+          "pct_change": 0.69,
+          "rsi14": 49.6,
+          "adx14": 18.1
+        }
+      ],
+      "name": "招商银行"
+    }
+  ],
+  "failures": []
+}
