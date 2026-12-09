@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09 03:08:02",
+  "generated_at": "2026-12-09 20:57:41",
   "market_summary": {
     "shanghai": {
-      "close": 3639.59,
-      "pct_change": 1.08
+      "close": 3635.07,
+      "pct_change": -0.12
     },
     "shenzhen": {
-      "close": 10768.18,
-      "pct_change": 1.59
+      "close": 10667.45,
+      "pct_change": -0.94
     }
   },
   "signals": [
@@ -43,19 +43,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.19,
-          "pct_change": 0.08,
-          "rsi14": 56.2,
-          "adx14": 21.4
+          "close": 12.08,
+          "pct_change": -0.9,
+          "rsi14": 51.2,
+          "adx14": 20.2
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.19,
-          "pct_change": 0.08,
-          "rsi14": 56.2,
-          "adx14": 21.4
+          "close": 12.08,
+          "pct_change": -0.9,
+          "rsi14": 51.2,
+          "adx14": 20.2
         }
       ],
       "name": "平安银行"
