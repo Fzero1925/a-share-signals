@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02 12:58:49",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-11 08:41:23",
   "strategy": "DailyMomentum",
-  "pool_size": 91,
+  "pool_size": 96,
   "selected": [
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "close": 25.4,
+      "target_amount": 20000.0
+    },
+    {
+      "code": "600839",
+      "name": "四川长虹",
+      "close": 8.75,
+      "target_amount": 20000.0
+    },
     {
       "code": "600410",
       "name": "华胜天成",
-      "close": 23.8,
+      "close": 27.83,
       "target_amount": 20000.0
     },
     {
-      "code": "300604",
-      "name": "长川科技",
-      "close": 228.45,
+      "code": "002261",
+      "name": "拓维信息",
+      "close": 32.01,
       "target_amount": 20000.0
     },
     {
-      "code": "000636",
-      "name": "风华高科",
-      "close": 34.19,
-      "target_amount": 20000.0
-    },
-    {
-      "code": "688256",
-      "name": "寒武纪",
-      "close": 1067.2,
-      "target_amount": 20000.0
-    },
-    {
-      "code": "600641",
-      "name": "先导基电",
-      "close": 33.59,
+      "code": "688072",
+      "name": "拓荆科技",
+      "close": 655.11,
       "target_amount": 20000.0
     }
   ],
@@ -62,24 +62,24 @@
     ],
     "skipped": [
       {
+        "code": "000158",
+        "reason": "现金不足"
+      },
+      {
+        "code": "600839",
+        "reason": "现金不足"
+      },
+      {
         "code": "600410",
         "reason": "现金不足"
       },
       {
-        "code": "300604",
-        "reason": "资金不足1手"
-      },
-      {
-        "code": "000636",
+        "code": "002261",
         "reason": "现金不足"
       },
       {
-        "code": "688256",
+        "code": "688072",
         "reason": "资金不足1手"
-      },
-      {
-        "code": "600641",
-        "reason": "现金不足"
       }
     ]
   },
@@ -229,6 +229,12 @@
     },
     {
       "date": "2026-12-02",
+      "equity": 6701.42,
+      "cash": 6701.42,
+      "positions": 5
+    },
+    {
+      "date": "2026-12-10",
       "equity": 6701.42,
       "cash": 6701.42,
       "positions": 5
