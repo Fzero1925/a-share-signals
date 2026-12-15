@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-11 08:41:23",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15 12:06:37",
   "strategy": "DailyMomentum",
-  "pool_size": 96,
+  "pool_size": 92,
   "selected": [
     {
-      "code": "000158",
-      "name": "常山北明",
-      "close": 25.4,
+      "code": "002268",
+      "name": "电科网安",
+      "close": 25.73,
       "target_amount": 20000.0
     },
     {
-      "code": "600839",
-      "name": "四川长虹",
-      "close": 8.75,
+      "code": "002242",
+      "name": "九阳股份",
+      "close": 38.35,
+      "target_amount": 20000.0
+    },
+    {
+      "code": "603667",
+      "name": "五洲新春",
+      "close": 61.04,
+      "target_amount": 20000.0
+    },
+    {
+      "code": "600797",
+      "name": "浙大网新",
+      "close": 8.94,
       "target_amount": 20000.0
     },
     {
       "code": "600410",
       "name": "华胜天成",
-      "close": 27.83,
-      "target_amount": 20000.0
-    },
-    {
-      "code": "002261",
-      "name": "拓维信息",
-      "close": 32.01,
-      "target_amount": 20000.0
-    },
-    {
-      "code": "688072",
-      "name": "拓荆科技",
-      "close": 655.11,
+      "close": 23.48,
       "target_amount": 20000.0
     }
   ],
@@ -58,28 +58,28 @@
       {
         "code": "000523",
         "reason": "无行情"
+      },
+      {
+        "code": "603667",
+        "reason": "涨停买不进"
       }
     ],
     "skipped": [
       {
-        "code": "000158",
+        "code": "002268",
         "reason": "现金不足"
       },
       {
-        "code": "600839",
+        "code": "002242",
+        "reason": "现金不足"
+      },
+      {
+        "code": "600797",
         "reason": "现金不足"
       },
       {
         "code": "600410",
         "reason": "现金不足"
-      },
-      {
-        "code": "002261",
-        "reason": "现金不足"
-      },
-      {
-        "code": "688072",
-        "reason": "资金不足1手"
       }
     ]
   },
@@ -235,6 +235,12 @@
     },
     {
       "date": "2026-12-10",
+      "equity": 6701.42,
+      "cash": 6701.42,
+      "positions": 5
+    },
+    {
+      "date": "2026-12-15",
       "equity": 6701.42,
       "cash": 6701.42,
       "positions": 5
