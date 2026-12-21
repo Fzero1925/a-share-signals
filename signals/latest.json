@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21 20:24:40",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22 00:19:08",
   "market_summary": {
     "shanghai": {
       "close": 3624.26,
@@ -43,18 +43,18 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 11.7,
-          "pct_change": -0.68,
-          "rsi14": 35.8,
+          "close": 11.77,
+          "pct_change": 0.6,
+          "rsi14": 39.9,
           "adx14": 17.6
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 11.7,
-          "pct_change": -0.68,
-          "rsi14": 35.8,
+          "close": 11.77,
+          "pct_change": 0.6,
+          "rsi14": 39.9,
           "adx14": 17.6
         }
       ],
@@ -67,19 +67,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 205.3,
-          "pct_change": -0.69,
-          "rsi14": 36.6,
-          "adx14": 31.8
+          "close": 208.8,
+          "pct_change": 1.7,
+          "rsi14": 41.0,
+          "adx14": 31.2
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 205.3,
-          "pct_change": -0.69,
-          "rsi14": 36.6,
-          "adx14": 31.8
+          "close": 208.8,
+          "pct_change": 1.7,
+          "rsi14": 41.0,
+          "adx14": 31.2
         }
       ],
       "name": "宁德时代"
@@ -115,19 +115,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 42.78,
-          "pct_change": 1.28,
-          "rsi14": 53.0,
-          "adx14": 13.2
+          "close": 42.52,
+          "pct_change": -0.61,
+          "rsi14": 49.8,
+          "adx14": 13.0
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 42.78,
-          "pct_change": 1.28,
-          "rsi14": 53.0,
-          "adx14": 13.2
+          "close": 42.52,
+          "pct_change": -0.61,
+          "rsi14": 49.8,
+          "adx14": 13.0
         }
       ],
       "name": "招商银行"
