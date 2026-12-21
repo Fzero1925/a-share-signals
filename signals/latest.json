@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 16:08:55",
+  "generated_at": "2026-12-21 20:24:40",
   "market_summary": {
     "shanghai": {
       "close": 3624.26,
@@ -19,19 +19,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1516.44,
-          "pct_change": 2.02,
-          "rsi14": 64.3,
-          "adx14": 45.5
+          "close": 1500.93,
+          "pct_change": -1.02,
+          "rsi14": 59.5,
+          "adx14": 45.3
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1516.44,
-          "pct_change": 2.02,
-          "rsi14": 64.3,
-          "adx14": 45.5
+          "close": 1500.93,
+          "pct_change": -1.02,
+          "rsi14": 59.5,
+          "adx14": 45.3
         }
       ],
       "name": "贵州茅台"
@@ -91,18 +91,18 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 53.69,
-          "pct_change": 0.43,
-          "rsi14": 43.1,
+          "close": 53.81,
+          "pct_change": 0.22,
+          "rsi14": 44.3,
           "adx14": 17.4
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 53.69,
-          "pct_change": 0.43,
-          "rsi14": 43.1,
+          "close": 53.81,
+          "pct_change": 0.22,
+          "rsi14": 44.3,
           "adx14": 17.4
         }
       ],
