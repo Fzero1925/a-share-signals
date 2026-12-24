@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 16:03:50",
+  "generated_at": "2026-12-24 19:59:26",
   "market_summary": {
     "shanghai": {
       "close": 3583.72,
@@ -43,19 +43,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.1,
-          "pct_change": 1.51,
-          "rsi14": 55.3,
-          "adx14": 16.4
+          "close": 12.06,
+          "pct_change": -0.33,
+          "rsi14": 53.4,
+          "adx14": 16.1
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.1,
-          "pct_change": 1.51,
-          "rsi14": 55.3,
-          "adx14": 16.4
+          "close": 12.06,
+          "pct_change": -0.33,
+          "rsi14": 53.4,
+          "adx14": 16.1
         }
       ],
       "name": "平安银行"
@@ -67,19 +67,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 209.72,
-          "pct_change": 0.94,
-          "rsi14": 42.6,
-          "adx14": 29.0
+          "close": 206.41,
+          "pct_change": -1.58,
+          "rsi14": 39.6,
+          "adx14": 28.4
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 209.72,
-          "pct_change": 0.94,
-          "rsi14": 42.6,
-          "adx14": 29.0
+          "close": 206.41,
+          "pct_change": -1.58,
+          "rsi14": 39.6,
+          "adx14": 28.4
         }
       ],
       "name": "宁德时代"
