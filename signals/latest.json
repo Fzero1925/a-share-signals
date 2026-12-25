@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24 22:27:15",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 15:45:49",
   "market_summary": {
     "shanghai": {
-      "close": 3583.72,
-      "pct_change": 0.14
+      "close": 3557.74,
+      "pct_change": -0.72
     },
     "shenzhen": {
-      "close": 10478.06,
-      "pct_change": 0.39
+      "close": 10310.05,
+      "pct_change": -1.6
     }
   },
   "signals": [
@@ -19,19 +19,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1535.84,
-          "pct_change": 0.38,
-          "rsi14": 65.7,
-          "adx14": 45.6
+          "close": 1526.75,
+          "pct_change": -0.59,
+          "rsi14": 62.9,
+          "adx14": 45.7
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1535.84,
-          "pct_change": 0.38,
-          "rsi14": 65.7,
-          "adx14": 45.6
+          "close": 1526.75,
+          "pct_change": -0.59,
+          "rsi14": 62.9,
+          "adx14": 45.7
         }
       ],
       "name": "贵州茅台"
@@ -91,19 +91,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 54.9,
-          "pct_change": 1.18,
-          "rsi14": 54.4,
-          "adx14": 16.2
+          "close": 54.3,
+          "pct_change": -1.09,
+          "rsi14": 49.0,
+          "adx14": 15.2
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 54.9,
-          "pct_change": 1.18,
-          "rsi14": 54.4,
-          "adx14": 16.2
+          "close": 54.3,
+          "pct_change": -1.09,
+          "rsi14": 49.0,
+          "adx14": 15.2
         }
       ],
       "name": "中国平安"
@@ -115,19 +115,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 43.92,
-          "pct_change": 2.31,
-          "rsi14": 63.4,
-          "adx14": 14.1
+          "close": 43.8,
+          "pct_change": -0.27,
+          "rsi14": 61.8,
+          "adx14": 15.3
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 43.92,
-          "pct_change": 2.31,
-          "rsi14": 63.4,
-          "adx14": 14.1
+          "close": 43.8,
+          "pct_change": -0.27,
+          "rsi14": 61.8,
+          "adx14": 15.3
         }
       ],
       "name": "招商银行"
