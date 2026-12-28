@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28 21:45:16",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 01:18:09",
   "market_summary": {
     "shanghai": {
       "close": 3553.67,
@@ -19,19 +19,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1531.49,
-          "pct_change": 0.31,
-          "rsi14": 63.8,
-          "adx14": 45.8
+          "close": 1528.0,
+          "pct_change": -0.23,
+          "rsi14": 62.6,
+          "adx14": 46.3
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1531.49,
-          "pct_change": 0.31,
-          "rsi14": 63.8,
-          "adx14": 45.8
+          "close": 1528.0,
+          "pct_change": -0.23,
+          "rsi14": 62.6,
+          "adx14": 46.3
         }
       ],
       "name": "贵州茅台"
@@ -115,19 +115,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 44.09,
-          "pct_change": 0.66,
-          "rsi14": 64.2,
-          "adx14": 16.9
+          "close": 44.22,
+          "pct_change": 0.29,
+          "rsi14": 65.2,
+          "adx14": 18.4
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 44.09,
-          "pct_change": 0.66,
-          "rsi14": 64.2,
-          "adx14": 16.9
+          "close": 44.22,
+          "pct_change": 0.29,
+          "rsi14": 65.2,
+          "adx14": 18.4
         }
       ],
       "name": "招商银行"
