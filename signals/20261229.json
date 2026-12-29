@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 16:58:25",
+  "generated_at": "2026-12-29 21:10:49",
   "market_summary": {
     "shanghai": {
       "close": 3562.5,
@@ -19,19 +19,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1528.0,
-          "pct_change": -0.23,
-          "rsi14": 62.6,
-          "adx14": 46.3
+          "close": 1532.0,
+          "pct_change": 0.26,
+          "rsi14": 63.4,
+          "adx14": 46.7
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 1528.0,
-          "pct_change": -0.23,
-          "rsi14": 62.6,
-          "adx14": 46.3
+          "close": 1532.0,
+          "pct_change": 0.26,
+          "rsi14": 63.4,
+          "adx14": 46.7
         }
       ],
       "name": "贵州茅台"
@@ -43,19 +43,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.08,
-          "pct_change": 0.17,
-          "rsi14": 54.3,
-          "adx14": 15.2
+          "close": 12.14,
+          "pct_change": 0.5,
+          "rsi14": 56.9,
+          "adx14": 15.3
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 12.08,
-          "pct_change": 0.17,
-          "rsi14": 54.3,
-          "adx14": 15.2
+          "close": 12.14,
+          "pct_change": 0.5,
+          "rsi14": 56.9,
+          "adx14": 15.3
         }
       ],
       "name": "平安银行"
@@ -67,19 +67,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 208.88,
-          "pct_change": 1.2,
-          "rsi14": 43.1,
-          "adx14": 26.9
+          "close": 206.71,
+          "pct_change": -1.04,
+          "rsi14": 40.9,
+          "adx14": 26.4
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 208.88,
-          "pct_change": 1.2,
-          "rsi14": 43.1,
-          "adx14": 26.9
+          "close": 206.71,
+          "pct_change": -1.04,
+          "rsi14": 40.9,
+          "adx14": 26.4
         }
       ],
       "name": "宁德时代"
@@ -91,19 +91,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 55.1,
-          "pct_change": 0.31,
-          "rsi14": 55.5,
-          "adx14": 14.0
+          "close": 55.33,
+          "pct_change": 0.42,
+          "rsi14": 57.3,
+          "adx14": 13.9
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 55.1,
-          "pct_change": 0.31,
-          "rsi14": 55.5,
-          "adx14": 14.0
+          "close": 55.33,
+          "pct_change": 0.42,
+          "rsi14": 57.3,
+          "adx14": 13.9
         }
       ],
       "name": "中国平安"
@@ -115,19 +115,19 @@
           "strategy": "TrendFollowStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 44.22,
-          "pct_change": 0.29,
-          "rsi14": 65.2,
-          "adx14": 18.4
+          "close": 44.75,
+          "pct_change": 1.2,
+          "rsi14": 69.1,
+          "adx14": 20.6
         },
         {
           "strategy": "MomentumStrategy",
           "action": "HOLD",
           "reason": "",
-          "close": 44.22,
-          "pct_change": 0.29,
-          "rsi14": 65.2,
-          "adx14": 18.4
+          "close": 44.75,
+          "pct_change": 1.2,
+          "rsi14": 69.1,
+          "adx14": 20.6
         }
       ],
       "name": "招商银行"
